@@ -1,0 +1,16 @@
+{
+  "hr": [
+    {"question": "Tell me about yourself.", "keywords": ["experience", "role", "studies"]},
+    {"question": "What are your strengths and weaknesses?", "keywords": ["strength", "weakness", "learning"]},
+    {"question": "Why do you want to join our company?", "keywords": ["company", "role", "fit"]}
+  ],
+  "technical": [
+    {"question": "Explain the difference between array and linked list.", "keywords": ["array", "linked list", "memory"]},
+    {"question": "What is a binary search and when to use it?", "keywords": ["binary search", "sorted", "logarithmic"]},
+    {"question": "Describe how a hash table works.", "keywords": ["hash", "collision", "hash function"]}
+  ],
+  "project": [
+    {"question": "Explain a project you built and your role in it.", "keywords": ["project", "role", "impact"]},
+    {"question": "What was the hardest bug you fixed?", "keywords": ["bug", "debug", "root cause"]}
+  ]
+}

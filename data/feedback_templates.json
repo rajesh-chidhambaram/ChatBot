@@ -1,0 +1,14 @@
+{
+  "positive": [
+    "Good structure and confidence; add one example for strength.",
+    "Clear answer; expand technical details for higher marks."
+  ],
+  "improve_length": [
+    "Answer was short; include examples and results.",
+    "Try to reach 20-60 words depending on the question."
+  ],
+  "improve_technical": [
+    "Mention relevant keywords and technologies used.",
+    "Explain trade-offs and why you chose a solution."
+  ]
+}

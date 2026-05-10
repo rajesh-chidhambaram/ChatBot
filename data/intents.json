@@ -1,0 +1,42 @@
+{
+  "resume": {
+    "keywords": ["resume", "cv", "format", "template"],
+    "patterns": ["How to prepare a resume", "resume tips", "CV format"],
+    "responses": ["For resume preparation: keep it concise (1 page if possible), highlight projects, include metrics, and tailor it to the job."]
+  },
+  "hr_interview": {
+    "keywords": ["hr", "hr interview", "hr questions", "introduce yourself", "strengths"],
+    "patterns": ["Tell me about yourself", "HR questions", "how to answer HR questions"],
+    "responses": ["HR tips: be honest, prepare a short intro (30-60s), state strengths with examples, and handle weaknesses with learning stories."]
+  },
+  "technical_interview": {
+    "keywords": ["technical", "coding", "algorithm", "system design", "data structure"],
+    "patterns": ["technical interview", "how to prepare for coding interviews"],
+    "responses": ["Technical tips: practice coding problems, explain your approach, write clean code, and test edge cases."]
+  },
+  "aptitude": {
+    "keywords": ["aptitude", "quant", "logical", "puzzles", "math"],
+    "patterns": ["aptitude practice", "quant questions"],
+    "responses": ["Aptitude preparation: practice basic topics (percentages, ratios, time & work), and timed mocks to build speed."]
+  },
+  "communication": {
+    "keywords": ["communication", "soft skills", "confidence", "speech"],
+    "patterns": ["improve communication", "confidence tips"],
+    "responses": ["Communication tips: practice speaking clearly, record yourself, and structure answers: intro -> details -> closing."]
+  },
+  "projects": {
+    "keywords": ["project", "explain project", "demo", "github"],
+    "patterns": ["how to explain project", "project explanation tips"],
+    "responses": ["When explaining projects: state the problem, your role, technologies, challenges, and impact with metrics."]
+  },
+  "gd": {
+    "keywords": ["group discussion", "gd", "group"],
+    "patterns": ["group discussion tips", "gd preparation"],
+    "responses": ["GD tips: listen actively, speak concisely, provide data, and summarise if you get a chance."]
+  },
+  "company_prep": {
+    "keywords": ["company", "preparation", "research", "interview round"],
+    "patterns": ["prepare for company", "company research"],
+    "responses": ["Company prep: research role, recent products, interview pattern, and tailor answers to company values."]
+  }
+}
